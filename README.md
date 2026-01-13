@@ -40,7 +40,7 @@ D’au moins 2 Go de RAM (recommandé).
 
 2.  **Cloner le dépôt Git  :**
     ```bash
-    git clone [https://github.com/TON_UTILISATEUR/nextcloud-auto-setup.git](https://github.com/TON_UTILISATEUR/nextcloud-auto-setup.git)
+    git clone https://github.com/Rayane269/nextcloud-auto-setup
     cd nextcloud-auto-setup/scripts
     ```
 3.  **Rendre le script exécutable :**
